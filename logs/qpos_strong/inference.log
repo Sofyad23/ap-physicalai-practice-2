@@ -1,0 +1,40 @@
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Среда:    PandaPickCube
+Эпизодов: 10
+
+  Эпизод 1/10: reward = 106.60, захват: ✘, успех: ✘ (расстояние до цели = 0.228 м, threshold = 0.05 м)
+  Эпизод 2/10: reward = 106.06, захват: ✘, успех: ✘ (расстояние до цели = 0.387 м, threshold = 0.05 м)
+  Эпизод 3/10: reward = 110.36, захват: ✘, успех: ✘ (расстояние до цели = 0.425 м, threshold = 0.05 м)
+  Эпизод 4/10: reward = 109.24, захват: ✘, успех: ✘ (расстояние до цели = 0.373 м, threshold = 0.05 м)
+  Эпизод 5/10: reward = 101.33, захват: ✘, успех: ✘ (расстояние до цели = 0.397 м, threshold = 0.05 м)
+  Эпизод 6/10: reward = 107.72, захват: ✘, успех: ✘ (расстояние до цели = 0.298 м, threshold = 0.05 м)
+  Эпизод 7/10: reward = 105.06, захват: ✘, успех: ✘ (расстояние до цели = 0.363 м, threshold = 0.05 м)
+  Эпизод 8/10: reward = 108.50, захват: ✘, успех: ✘ (расстояние до цели = 0.436 м, threshold = 0.05 м)
+  Эпизод 9/10: reward = 113.17, захват: ✘, успех: ✘ (расстояние до цели = 0.389 м, threshold = 0.05 м)
+  Эпизод 10/10: reward = 100.91, захват: ✘, успех: ✘ (расстояние до цели = 0.384 м, threshold = 0.05 м)
+
+Итого: захватов 0/10, success rate = 0/10, средняя награда 106.89
